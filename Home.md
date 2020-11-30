@@ -7,5 +7,7 @@ Welcome to the dcli wiki!
 * run 'cargo fmt' on all projects
 * src/cargo build --release
 * Run 'strip; on all generated binaries
+* test binaries
+* tag source
 
 
