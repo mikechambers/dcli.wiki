@@ -15,13 +15,13 @@ When you run the first command you will get this dialog:
 
 IMAGE
 
-Just click ok.
+Just click "Cancel".
 
 Then run the second command. This will open the system preferences to the security tab, and will look like this:
 
 IMAGE
 
-Click Allow. This whitelists the app and you now run it without any issues.
+Click "Allow Anyways" on the bottom right. This whitelists the app and you now run it without any issues.
 
 Apple has posted information on this in the following two docs:
 
