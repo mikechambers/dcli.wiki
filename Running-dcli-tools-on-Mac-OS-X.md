@@ -11,13 +11,13 @@ Replace 'dclic' with the tool you are trying to run.
 
 When you run the first command you will get this dialog:
 
-IMAGE
+[[https://github.com/mikechambers/dcli/blob/main/wiki/running-on-osx/dialog-1.png|alt=Dialog 1]]
 
 Just click "Cancel".
 
 Then run the second command. This will open the system preferences to the security tab, and will look like this:
 
-IMAGE
+[[https://github.com/mikechambers/dcli/blob/main/wiki/running-on-osx/dialog-2.png|alt=Dialog 2]]
 
 Click "Allow Anyways" on the bottom right. This whitelists the app and you now run it without any issues.
 
