@@ -1,6 +1,4 @@
-# Running dcli tools on Mac OS X
-
-Currently, the dcli tools are not signed which can cause some hassle the first time you run them on Mac OS X. You must manually give each app permission to run the first time you run it.
+Currently, the [dcli](https://github.com/mikechambers/dcli/) tools are not signed which can cause some hassle the first time you run them on Mac OS X. You must manually give each app permission to run the first time you run it.
 
 Here is a quick and relatively painless way to approve each app (you only have to do this the first time you run each tool). It consists of the commands run from the terminal:
 
