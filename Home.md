@@ -1,7 +1,7 @@
 Welcome to the dcli wiki!
 
 # Index
-* Running on Mac OS X
+* [Running on Mac OS X](Running-dcli-tools-on-Mac-OS-X)
 * Release Checklist
 
 # Releases Checklist
