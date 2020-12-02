@@ -15,7 +15,7 @@ When you run the first command you will get this dialog:
 
 Just click "Cancel".
 
-Then run the second command. This will open the system preferences to the security tab, and will look like this:
+Then run the second command. This will open the system preferences to the General tab in the security panel, and will look like this:
 
 [[https://github.com/mikechambers/dcli/blob/main/wiki/running-on-osx/dialog-2.png|alt=Dialog 2]]
 
