@@ -3,11 +3,11 @@ Currently, the [dcli](https://github.com/mikechambers/dcli/) tools are not signe
 Here is a quick and relatively painless way to approve each app (you only have to do this the first time you run each tool). It consists of the commands run from the terminal:
 
 ```
-dclic
+dclims
 open "x-apple.systempreferences:com.apple.preference.security?General"
 ```
 
-Replace 'dclic' with the tool you are trying to run.
+Replace 'dclims' with the tool you are trying to run.
 
 When you run the first command you will get this dialog:
 
