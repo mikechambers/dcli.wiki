@@ -1,5 +1,9 @@
 Welcome to the dcli wiki!
 
+# Index
+* Running on Mac OS X
+* Release Checklist
+
 # Releases Checklist
 
 * Update version number in all cargo.toml files
