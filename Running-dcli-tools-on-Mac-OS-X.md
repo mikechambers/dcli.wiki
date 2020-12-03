@@ -27,7 +27,7 @@ Now, run the app again, and you will get one more dialog:
 
 Just click "Open". This whitelists the app and you now run it without any issues.
 
-The project includes a simple bash script [here](https://github.com/mikechambers/dcli/blob/main/tests/runapps) which will run all of the apps. You can use this to make sure you gave all of them permission to run. You can run the first two steps above to give the apps permission, then run this script to show all of the final permission dialogs (then run again to confirm everything is setup). Phew... what a pain!
+The project includes a simple bash script [here](https://github.com/mikechambers/dcli/blob/main/tests/runapps) which will run all of the apps. You can use this to make sure you gave all of the tools permission to run. You can run the first two steps above to give the apps permission, then run this script to show all of the final permission dialogs (then run again to confirm everything is setup). Phew... what a pain!
 
 Apple has posted information on this in the following two docs:
 
