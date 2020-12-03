@@ -21,6 +21,8 @@ Then run the second command. This will open the system preferences to the Genera
 
 Click "Allow Anyways" on the bottom right. This whitelists the app and you now run it without any issues.
 
+The project includes a simple bash script [here](https://github.com/mikechambers/dcli/blob/main/tests/runapps) which will run all of the apps. You can use this to make sure you gave all of them permission to run.
+
 Apple has posted information on this in the following two docs:
 
 * [Open a Mac app from an unidentified developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
