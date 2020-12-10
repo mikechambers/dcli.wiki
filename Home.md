@@ -6,6 +6,7 @@
 
 ## Development
 * [Release Checklist](Release-Checklist)
+* [App Argument Standards](App-Argument-Standards)
 
 
 
