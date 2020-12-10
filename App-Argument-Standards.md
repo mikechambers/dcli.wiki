@@ -1,0 +1,1 @@
+This page lists short and long name argument standards to use across apps.
