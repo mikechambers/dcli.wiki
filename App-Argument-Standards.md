@@ -14,6 +14,7 @@ This page lists short and long name argument standards to use across apps.
 | version | X | XXX |
 
 ## Others
+
 | TOOL | COMMAND | SHORT NAME | LONG NAME |
-|---------|------------|-----------|
+|---------|------|------|-----------|
 | dcliah | start moment | X | XXX |
