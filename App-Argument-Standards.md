@@ -18,8 +18,8 @@ This page lists short and long name argument standards to use across apps.
 
 | TOOL | COMMAND | SHORT NAME | LONG NAME | NOTE |
 |---------|------|------|-----------|----------|
-| dcliah | start moment | -s | --start-moment | |
-| dcliah | start time   | -t    | --start-time  | |
+| dcliah | moment | -s | --moment | |
+| dcliah | custom time   | -t    | --custom-time  | |
 | dcliah    | mode  | -a    | --mode    |  move to standard  |
 | dcliah    | display limit | -d    | --display-limit | |
 | dclics    | period    |   | --period  | |
