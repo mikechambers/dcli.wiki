@@ -18,23 +18,8 @@ This page lists short and long name argument standards to use across apps.
 | hash    | -h | --hash  | Item hash id from Destiny 2 API |
 | name    | -n | --name  | Platform display name or steam64 id. |
 | timeformat |  -f | --time_format | Format that date / time is specified in |
-| force   |  -F    | --forace | Force an action |
+| force   |  -F    | --force | Force an action |
+| custom time | -t | --custom-time | Custom time that should be used (in RFC 3339 format) |
+| check | -C | --check | A check should be made, but action not carried out |
 
 *drop --output and replace with --tsv
-
-## TODO
-
-* dcliah : change --display-limit to limit.
-
-## Others
-
-| TOOL | COMMAND | SHORT NAME | LONG NAME | NOTE |
-|---------|------|------|-----------|----------|
-| dcliah | custom time   | -t    | --custom-time  | |
-| dclics    | period    |   | --period  | |
-| dclim | force | -F    | --force   | |
-| dclim | check | -C    | --check   | |
-
-
-
-
