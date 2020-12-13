@@ -17,6 +17,8 @@ This page lists short and long name argument standards to use across apps.
 | limit   | -L | --limit | Limit the amount of data displayed |
 | hash    | -h | --hash  | Item hash id from Destiny 2 API |
 | name    | -n | --name  | Platform display name or steam64 id. |
+| timeformat |  -f | --time_format | Format that date / time is specified in |
+| force   |  -F    | --forace | Force an action |
 
 *drop --output and replace with --tsv
 
@@ -32,8 +34,7 @@ This page lists short and long name argument standards to use across apps.
 | dclics    | period    |   | --period  | |
 | dclim | force | -F    | --force   | |
 | dclim | check | -C    | --check   | |
-| dclitime  | moment    | -m    | --moment  | |
-| dclitime  | format    | -f    | --format  | |
+
 
 
 
