@@ -13,7 +13,7 @@ This page lists short and long name argument standards to use across apps.
 | mode | -M | --mode | Activity mode to retrieve info for |
 | help | -h | --help | Short and Long form help |
 | version | -V | --version  | Print the app version |
-| moment  | X | --moment  | The Destiny 2 moment to use |
+| moment  | -T | --moment  | The Destiny 2 moment to use |
 | limit   | -L | --limit | Limit the amount of data displayed |
 | hash    | -h | --hash  | Item hash id from Destiny 2 API |
 | name    | -n | --name  | Platform display name or steam64 id. |
