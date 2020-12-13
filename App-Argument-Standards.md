@@ -1,31 +1,34 @@
 This page lists short and long name argument standards to use across apps.
 
 ## Common
-| COMMAND | SHORT NAME | LONG NAME |
-|---------|------------|-----------|
-| member id | -m | --member_id |
-| character id | -c | --character_id |
-| platform | -p | --platform  |
-| manifest dir | -D | --manifest-dir |
-| manifest path | -P | --manifest-path |
-| output | -o | --output |
-| verbose | -V | --verbose |
-| mode | -M | --mode |
-| help | -h | --help |
-| version | X | --version  |
+| COMMAND | SHORT NAME | LONG NAME | DESCRIPTION |
+|---------|------------|-----------|-------------|
+| member id | -m | --member_id | Destiny 2 member id, (dclims) |
+| character id | -c | --character_id | Destiny 2 character id (dclic) |
+| platform | -p | --platform  | Platform for member id (dclims) |
+| manifest dir | -D | --manifest-dir | Directory manifest files will be stored |
+| manifest path | -P | --manifest-path | Path to manifest.sqlite3 file (dclim) |
+| output | -o | --output | Output format |
+| verbose | -V | --verbose | Output addition status info to stderr |
+| mode | -M | --mode | Activity mode to retrieve info for |
+| help | -h | --help | Short and Long form help |
+| version | X | --version  | Print the app version |
+| moment  | X | --moment  | The Destiny 2 moment to use |
+| limit   | X | --limit | Limit the amount of data displayed |
 
 *drop --output and replace with --tsv
+
+## TODO
+
+* dcliah : change --display-limit to limit.
 
 ## Others
 
 | TOOL | COMMAND | SHORT NAME | LONG NAME | NOTE |
 |---------|------|------|-----------|----------|
-| dcliah | moment | -s | --moment | |
 | dcliah | custom time   | -t    | --custom-time  | |
-| dcliah    | mode  | -a    | --mode    |  move to standard  |
 | dcliah    | display limit | -d    | --display-limit | |
 | dclics    | period    |   | --period  | |
-| dclics    | mode  |   |   --mode | move to standard |
 | dclim | force | -f    | --force   | |
 | dclim | check | -c    | --check   | |
 | dclims    | hash  |   | --hash    | |
