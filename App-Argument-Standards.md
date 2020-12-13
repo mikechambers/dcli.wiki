@@ -14,6 +14,8 @@ This page lists short and long name argument standards to use across apps.
 | help | -h | --help |
 | version | X | --version  |
 
+*drop --output and replace with --tsv
+
 ## Others
 
 | TOOL | COMMAND | SHORT NAME | LONG NAME | NOTE |
