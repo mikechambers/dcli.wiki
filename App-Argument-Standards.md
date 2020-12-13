@@ -15,6 +15,7 @@ This page lists short and long name argument standards to use across apps.
 | version | -V | --version  | Print the app version |
 | moment  | X | --moment  | The Destiny 2 moment to use |
 | limit   | -L | --limit | Limit the amount of data displayed |
+| hash    | -h | --hash  | Item hash id from Destiny 2 API |
 
 *drop --output and replace with --tsv
 
