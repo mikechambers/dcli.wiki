@@ -9,10 +9,10 @@ This page lists short and long name argument standards to use across apps.
 | manifest dir | -D | --manifest-dir | Directory manifest files will be stored |
 | manifest path | -P | --manifest-path | Path to manifest.sqlite3 file (dclim) |
 | output | -o | --output | Output format |
-| verbose | -V | --verbose | Output addition status info to stderr |
+| verbose | -v | --verbose | Output addition status info to stderr |
 | mode | -M | --mode | Activity mode to retrieve info for |
 | help | -h | --help | Short and Long form help |
-| version | X | --version  | Print the app version |
+| version | -V | --version  | Print the app version |
 | moment  | X | --moment  | The Destiny 2 moment to use |
 | limit   | X | --limit | Limit the amount of data displayed |
 
