@@ -14,7 +14,7 @@ This page lists short and long name argument standards to use across apps.
 | help | -h | --help | Short and Long form help |
 | version | -V | --version  | Print the app version |
 | moment  | X | --moment  | The Destiny 2 moment to use |
-| limit   | X | --limit | Limit the amount of data displayed |
+| limit   | -L | --limit | Limit the amount of data displayed |
 
 *drop --output and replace with --tsv
 
