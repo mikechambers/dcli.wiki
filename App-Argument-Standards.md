@@ -27,10 +27,9 @@ This page lists short and long name argument standards to use across apps.
 | TOOL | COMMAND | SHORT NAME | LONG NAME | NOTE |
 |---------|------|------|-----------|----------|
 | dcliah | custom time   | -t    | --custom-time  | |
-| dcliah    | display limit | -d    | --display-limit | |
 | dclics    | period    |   | --period  | |
-| dclim | force | -f    | --force   | |
-| dclim | check | -c    | --check   | |
+| dclim | force | -F    | --force   | |
+| dclim | check | -C    | --check   | |
 | dclims    | hash  |   | --hash    | |
 | dclics    | id    | -i    | --id  | |
 | dclitime  | moment    | -m    | --moment  | |
