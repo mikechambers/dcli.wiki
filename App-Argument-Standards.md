@@ -21,5 +21,6 @@ This page lists short and long name argument standards to use across apps.
 | force   |  -F    | --force | Force an action |
 | custom time | -t | --custom-time | Custom time that should be used (in RFC 3339 format) |
 | check | -C | --check | A check should be made, but action not carried out |
+| store path | -S | --store-path | Path to the activity store sqlite db. |
 
 *drop --output and replace with --tsv
