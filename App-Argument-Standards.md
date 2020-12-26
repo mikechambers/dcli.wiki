@@ -23,4 +23,3 @@ This page lists short and long name argument standards to use across apps.
 | check | -C | --check | A check should be made, but action not carried out |
 | store path | -S | --store-path | Path to the activity store sqlite db. |
 | weapon count | -w | --weapon-count | Number of weapon results to display |
-*drop --output and replace with --tsv
