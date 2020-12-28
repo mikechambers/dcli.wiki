@@ -20,7 +20,7 @@ This page lists short and long name argument standards to use across apps.
 | timeformat |  -f | --time-format | Format that date / time is specified in |
 | force   |  -F    | --force | Force an action |
 | custom time | -t | --custom-time | Custom time that should be used (in RFC 3339 format) |
-| check | -C | --check | A check should be made, but action not carried out |
+| check | -K | --check | A check should be made, but action not carried out |
 | store path | -S | --store-path | Path to the activity store sqlite db. |
 | weapon count | -w | --weapon-count | Number of weapon results to display |
 | no sync | -N | --no-sync | Do not sync activities |
