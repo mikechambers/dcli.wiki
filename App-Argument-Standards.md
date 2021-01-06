@@ -25,3 +25,4 @@ This page lists short and long name argument standards to use across apps.
 | weapon count | -w | --weapon-count | Number of weapon results to display |
 | no sync | -N | --no-sync | Do not sync activities |
 | class | -C | --class | Specifies Destiny 2 class selection |
+| weapon sort | -W | --weapon-sort | Specifies sort order to weapon results |
