@@ -27,3 +27,4 @@ This page lists short and long name argument standards to use across apps.
 | class | -C | --class | Specifies Destiny 2 class selection |
 | weapon sort | -W | --weapon-sort | Specifies sort order to weapon results |
 | extended | -e | --extended | Display additional data details |
+| activity index | -a | --activity-index | Activity index to display |
