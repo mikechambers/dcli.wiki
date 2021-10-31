@@ -3,9 +3,6 @@ This page lists short and long name argument standards to use across apps.
 ## Common
 | COMMAND | SHORT NAME | LONG NAME | DESCRIPTION |
 |---------|------------|-----------|-------------|
-| member id | -m | --member-id | Destiny 2 member id, (dclims) |
-| character id | -c | --character-id | Destiny 2 character id (dclic) |
-| platform | -p | --platform  | Platform for member id (dclims) |
 | manifest dir | -D | --manifest-dir | Directory manifest files will be stored |
 | manifest path | -P | --manifest-path | Path to manifest.sqlite3 file (dclim) |
 | output format | -O | --output-format | Output format |
@@ -25,6 +22,7 @@ This page lists short and long name argument standards to use across apps.
 | check | -K | --check | A check should be made, but action not carried out |
 | store path | -S | --store-path | Path to the activity store sqlite db. |
 | weapon count | -w | --weapon-count | Number of weapon results to display |
+| medal count | -m | --medal-count | Number of medals to display |
 | no sync | -N | --no-sync | Do not sync activities |
 | class | -C | --class | Specifies Destiny 2 class selection |
 | weapon sort | -W | --weapon-sort | Specifies sort order to weapon results |
