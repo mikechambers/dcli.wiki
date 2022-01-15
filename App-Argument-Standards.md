@@ -28,3 +28,9 @@ This page lists short and long name argument standards to use across apps.
 | weapon sort | -W | --weapon-sort | Specifies sort order to weapon results |
 | details | -d | --details | Display additional data details |
 | activity index | -a | --activity-index | Activity index to display |
+| api key | -k | --api-key | Destiny API Key |
+| import group | -i | --import-group | Import all members of group / clan via group id |
+| list | -i | --list | List player / Bungie names being synced |
+| remove | -r | --remove | Player(s) to remove from being synced |
+| add | -A | --add | Player(s) to add to be synced |
+| sync | -s | --sync | Sync player acitivities. |
