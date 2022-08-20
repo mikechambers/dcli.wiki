@@ -34,3 +34,4 @@ This page lists short and long name argument standards to use across apps.
 | remove | -r | --remove | Player(s) to remove from being synced |
 | add | -A | --add | Player(s) to add to be synced |
 | sync | -s | --sync | Sync player acitivities. |
+| stat | -x | --stat | Player stat |
