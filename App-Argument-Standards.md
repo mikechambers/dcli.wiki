@@ -33,5 +33,6 @@ This page lists short and long name argument standards to use across apps.
 | list | -i | --list | List player / Bungie names being synced |
 | remove | -r | --remove | Player(s) to remove from being synced |
 | add | -A | --add | Player(s) to add to be synced |
-| sync | -s | --sync | Sync player acitivities. |
+| sync | -s | --sync | Sync player activities. |
 | stat | -x | --stat | Player stat |
+| daemon | -d | --daemon | Run in daemon mode (dclisync) |
