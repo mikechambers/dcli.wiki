@@ -36,3 +36,4 @@ This page lists short and long name argument standards to use across apps.
 | sync | -s | --sync | Sync player activities. |
 | stat | -x | --stat | Player stat |
 | daemon | -d | --daemon | Run in daemon mode (dclisync) |
+| intreval | -I | --interval | Refresh interval in seconds |
